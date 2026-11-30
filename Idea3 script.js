@@ -17,9 +17,9 @@ const TEAM_CONTACTS = {
 
     jaishree: {
         name: "Jai Shree",
-        email: "jaishree@example.com",
-        phone: "+919876543211",
-        whatsapp: "919876543211",
+        email: "mailing2kuromi@gmail.com",
+        phone: "+917305485270",
+        whatsapp: "917305485270",
         message: "Hey! Feel free to connect with Jai Shree."
     }
 };
