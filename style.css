@@ -1,6 +1,6 @@
-/* ===================================
-   ILAI TEAM PORTFOLIO - MAIN STYLES
-=================================== */
+/* ======================================
+   ILAI TEAM PORTFOLIO
+====================================== */
 
 :root {
     --purple: #7041a6;
@@ -59,7 +59,7 @@ button {
 }
 
 
-/* NAVBAR */
+/* NAVIGATION */
 
 .navbar {
     min-height: 82px;
@@ -89,11 +89,12 @@ button {
 
 .navbar nav {
     display: flex;
-    gap: 32px;
+    flex-wrap: wrap;
+    gap: 25px;
 }
 
 .navbar nav a {
-    font-size: 13px;
+    font-size: 12px;
     color: #6d6079;
     transition: color 0.3s ease;
 }
@@ -128,7 +129,6 @@ button {
     gap: 30px;
     position: relative;
     overflow: hidden;
-
     background:
         radial-gradient(ellipse at 90% 10%, #f8d8e5 0%, transparent 38%),
         radial-gradient(ellipse at 5% 100%, #e6dcff 0%, transparent 38%),
@@ -206,6 +206,9 @@ button {
     border-radius: 50%;
     background: #65b99e;
 }
+
+
+/* HERO ART */
 
 .hero-art {
     min-height: 390px;
@@ -370,6 +373,7 @@ button {
     color: var(--purple);
 }
 
+
 /* QUOTATION BOX */
 
 .quote-box {
@@ -381,7 +385,6 @@ button {
     border: 1px solid rgba(112, 65, 166, 0.14);
     border-left: 4px solid var(--purple);
     box-shadow: 0 12px 30px rgba(57, 34, 84, 0.06);
-    position: relative;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -468,7 +471,7 @@ button {
 }
 
 .click-hint {
-    background: #f0e6ff;
+    background: var(--lavender);
     color: var(--purple);
     padding: 12px 15px;
     border-radius: 30px;
@@ -679,6 +682,195 @@ button {
 }
 
 
+/* OUR PROJECT */
+
+.project-section {
+    background: #eee6ff;
+}
+
+.project-card {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    background: #fffaf7;
+    border: 1px solid rgba(112, 65, 166, 0.13);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 18px 50px rgba(57, 34, 84, 0.07);
+}
+
+.project-visual {
+    min-height: 390px;
+    background: #d8c5ff;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.project-orbit {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(57, 34, 84, 0.22);
+}
+
+.orbit-one {
+    width: 310px;
+    height: 310px;
+}
+
+.orbit-two {
+    width: 230px;
+    height: 230px;
+    border-style: dashed;
+}
+
+.project-symbol {
+    position: relative;
+    z-index: 2;
+    width: 180px;
+    height: 180px;
+    border-radius: 38% 62% 55% 45%;
+    background: var(--dark-purple);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 20px 40px rgba(57, 34, 84, 0.2);
+    transform: rotate(-5deg);
+}
+
+.project-symbol > span:first-child {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.project-heart {
+    color: var(--pink);
+    font-size: 24px;
+}
+
+.project-floating {
+    position: absolute;
+    color: var(--dark-purple);
+    font-size: 30px;
+}
+
+.project-float-one {
+    top: 60px;
+    left: 50px;
+}
+
+.project-float-two {
+    right: 55px;
+    top: 95px;
+    color: #a64d80;
+}
+
+.project-float-three {
+    bottom: 65px;
+    left: 65px;
+    font-size: 38px;
+}
+
+.project-label {
+    position: absolute;
+    bottom: 22px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 9px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: var(--dark-purple);
+}
+
+.project-content {
+    padding: 48px 42px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.project-kicker {
+    color: var(--purple);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.project-content h2 {
+    margin-top: 15px;
+    color: var(--dark-purple);
+    font-size: clamp(32px, 3.6vw, 45px);
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+}
+
+.project-content h2 span {
+    color: var(--purple);
+}
+
+.project-description {
+    margin-top: 20px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 2;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.project-tags span {
+    background: #eee5ff;
+    color: var(--purple);
+    padding: 8px 11px;
+    border-radius: 30px;
+    font-size: 9px;
+    font-weight: 600;
+}
+
+.project-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 28px;
+    padding: 15px 19px;
+    min-width: 205px;
+    border-radius: 10px;
+    background: var(--dark-purple);
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.project-button:hover {
+    background: var(--purple);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 24px rgba(57, 34, 84, 0.16);
+}
+
+.project-button-arrow {
+    font-size: 18px;
+}
+
+.project-small-note {
+    color: #9b8ca6;
+    font-size: 10px;
+    margin-top: 15px;
+}
+
+
 /* CONTACT POPUP */
 
 .popup-backdrop {
@@ -730,7 +922,6 @@ button {
     border-radius: 50%;
     font-size: 24px;
     cursor: pointer;
-    transition: 0.2s ease;
 }
 
 .popup-close:hover {
@@ -839,7 +1030,6 @@ button {
     background: #f4edff;
     color: var(--purple);
     font-size: 16px;
-    transition: 0.2s ease;
 }
 
 .contact-action:hover {
@@ -905,7 +1095,6 @@ button {
     font-size: 10px;
     letter-spacing: 1.5px;
     color: #e5d6ff;
-    transition: 0.3s ease;
 }
 
 .back-top:hover {
@@ -924,7 +1113,7 @@ button {
 }
 
 
-/* ANIMATION */
+/* ANIMATIONS */
 
 @keyframes float {
     0%, 100% {
@@ -945,7 +1134,11 @@ button {
     }
 
     .navbar nav {
-        gap: 18px;
+        gap: 12px;
+    }
+
+    .navbar nav a {
+        font-size: 10px;
     }
 
     .hero {
@@ -975,6 +1168,10 @@ button {
         flex-direction: row;
         flex-wrap: wrap;
     }
+
+    .project-content {
+        padding: 35px 25px;
+    }
 }
 
 
@@ -983,8 +1180,9 @@ button {
 @media (max-width: 600px) {
     .navbar {
         min-height: 70px;
-        padding: 0 5%;
-        gap: 8px;
+        padding: 10px 5%;
+        gap: 10px;
+        flex-wrap: wrap;
     }
 
     .logo {
@@ -992,7 +1190,11 @@ button {
     }
 
     .navbar nav {
-        gap: 10px;
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+        padding-bottom: 8px;
     }
 
     .navbar nav a {
@@ -1108,6 +1310,37 @@ button {
     .know-more-button {
         padding: 10px;
         font-size: 9px;
+    }
+
+    .project-card {
+        grid-template-columns: 1fr;
+    }
+
+    .project-visual {
+        min-height: 300px;
+    }
+
+    .project-orbit.orbit-one {
+        width: 260px;
+        height: 260px;
+    }
+
+    .project-orbit.orbit-two {
+        width: 195px;
+        height: 195px;
+    }
+
+    .project-symbol {
+        width: 150px;
+        height: 150px;
+    }
+
+    .project-content {
+        padding: 30px 23px;
+    }
+
+    .project-content h2 {
+        font-size: 35px;
     }
 
     .contact-popup {
