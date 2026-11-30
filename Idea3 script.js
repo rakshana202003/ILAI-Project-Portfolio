@@ -9,9 +9,9 @@
 const TEAM_CONTACTS = {
     rakshana: {
         name: "Rakshana",
-        email: "rakshana@example.com",
-        phone: "+919876543210",
-        whatsapp: "919876543210",
+        email: "rakshana202003@gmail.com",
+        phone: "+919094897114",
+        whatsapp: "919094897114",
         message: "Hey! Feel free to connect with Rakshana."
     },
 
