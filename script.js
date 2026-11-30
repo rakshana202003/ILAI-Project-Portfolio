@@ -4,22 +4,22 @@
 
 
 // 1. INDIVIDUAL CONTACT DETAILS
-// Replace these sample details with your real details.
+// Replace the sample details with your actual details.
 
 const TEAM_CONTACTS = {
     rakshana: {
         name: "Rakshana",
-        email: "rakshana202003@gmail.com",
-        phone: "+919094897114",
-        whatsapp: "919094897114",
+        email: "rakshana@example.com",
+        phone: "+919876543210",
+        whatsapp: "919876543210",
         message: "Hey! Feel free to connect with Rakshana."
     },
 
     jaishree: {
         name: "Jai Shree",
-        email: "mailing2kuromi@gmail.com",
-        phone: "+917305485270",
-        whatsapp: "917305485270",
+        email: "jaishree@example.com",
+        phone: "+919876543211",
+        whatsapp: "919876543211",
         message: "Hey! Feel free to connect with Jai Shree."
     }
 };
@@ -43,7 +43,7 @@ const phoneAction = document.getElementById("phoneAction");
 const whatsappAction = document.getElementById("whatsappAction");
 
 
-// 3. OPEN THE SELECTED MEMBER'S CONTACT POPUP
+// 3. OPEN INDIVIDUAL CONTACT POPUP
 
 function openMemberContact(memberKey) {
     const member = TEAM_CONTACTS[memberKey];
@@ -63,8 +63,7 @@ function openMemberContact(memberKey) {
 
     const whatsappNumber = member.whatsapp.replace(/\D/g, "");
 
-    whatsappAction.href =
-        "https://wa.me/" + whatsappNumber;
+    whatsappAction.href = "https://wa.me/" + whatsappNumber;
 
     popupBackdrop.classList.add("active");
     popupBackdrop.setAttribute("aria-hidden", "false");
@@ -75,7 +74,7 @@ function openMemberContact(memberKey) {
 }
 
 
-// 4. CLOSE THE CONTACT POPUP
+// 4. CLOSE CONTACT POPUP
 
 function closeMemberContact() {
     popupBackdrop.classList.remove("active");
@@ -85,24 +84,23 @@ function closeMemberContact() {
 }
 
 
-// 5. PROFILE CARD CLICK BEHAVIOUR
+// 5. MEMBER CARD CLICK EVENTS
 
 memberCards.forEach(function (card) {
 
+    card.setAttribute("tabindex", "0");
+
     card.addEventListener("click", function (event) {
 
-        // Know More opens the individual portfolio link.
-        // Do not open the contact popup for this click.
+        // Allow Know More links to open their own websites.
         if (event.target.closest(".know-more-button")) {
             return;
         }
 
-        // Contact button or card click shows that member's details.
+        // Clicking the card or Contact button opens
+        // only the selected member's contact details.
         openMemberContact(card.dataset.member);
     });
-
-    // Keyboard support: Enter or Space opens the contact popup.
-    card.setAttribute("tabindex", "0");
 
     card.addEventListener("keydown", function (event) {
 
@@ -130,7 +128,6 @@ popupBackdrop.addEventListener("click", function (event) {
     if (event.target === popupBackdrop) {
         closeMemberContact();
     }
-
 });
 
 
@@ -144,7 +141,6 @@ document.addEventListener("keydown", function (event) {
     ) {
         closeMemberContact();
     }
-
 });
 
 
@@ -163,9 +159,7 @@ if ("IntersectionObserver" in window) {
                     entry.target.classList.add("visible");
                     observer.unobserve(entry.target);
                 }
-
             });
-
         },
         {
             threshold: 0.12
@@ -181,7 +175,6 @@ if ("IntersectionObserver" in window) {
     revealElements.forEach(function (element) {
         element.classList.add("visible");
     });
-
 }
 
 
